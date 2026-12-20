@@ -15,13 +15,14 @@ Two supervised models built on one dataset, with an evaluation designed so that 
 
 ```
 .
-├──  hotel_bookings_v2.csv        club dataset (117,576 rows x 27 columns)
+├── hotel_bookings_v2.csv            club dataset (117,576 rows x 27 columns)
 ├── hotel_bookings_project.ipynb     full analysis, runs top to bottom
 ├── presentation.pptx                five-minute slide deck
-└── README.md
+├── README.md
+└── LICENSE                          MIT
 ```
 
-The notebook reads `data/hotel_bookings_v2.csv` with a relative path, so run it from the folder that contains `data/`.
+The notebook looks for the dataset at `data/hotel_bookings_v2.csv` first and falls back to `hotel_bookings_v2.csv` in the same folder as the notebook, so it runs with either layout. Run it from the folder that contains the notebook.
 
 **Environment:** Python 3.13, pandas 3.0, NumPy 2.5, scikit-learn 1.9, matplotlib, seaborn. Running the whole notebook takes about 12 minutes on two CPU cores. All randomness uses seed `42`, so results are reproducible.
 
@@ -221,6 +222,6 @@ Learning curves for both final models show the validation score still improving 
 
 ## 8. Reproducing the results
 
-1. Place `hotel_bookings_v2.csv` in `data/`.
+1. Keep `hotel_bookings_v2.csv` next to the notebook (or inside a `data/` folder).
 2. Open `hotel_bookings_project.ipynb` and run all cells from top to bottom.
 3. The summary table in section 8 of the notebook reproduces the final results above.
