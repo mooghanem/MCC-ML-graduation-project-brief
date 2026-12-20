@@ -15,8 +15,7 @@ Two supervised models built on one dataset, with an evaluation designed so that 
 
 ```
 .
-├── data/
-│   └── hotel_bookings_v2.csv        club dataset (117,576 rows x 27 columns)
+├──  hotel_bookings_v2.csv        club dataset (117,576 rows x 27 columns)
 ├── hotel_bookings_project.ipynb     full analysis, runs top to bottom
 ├── presentation.pptx                five-minute slide deck
 └── README.md
